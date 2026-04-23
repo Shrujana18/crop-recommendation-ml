@@ -1,0 +1,20 @@
+{
+  "name": "Crop Recommendation System",
+  "description": "A Machine Learning-based Crop Recommendation System that predicts the most suitable crop using soil nutrients and environmental factors such as Nitrogen (N), Phosphorus (P), Potassium (K), temperature, humidity, pH, and rainfall.",
+  "version": "1.0",
+  "author": "Your Name",
+  "technology": [
+    "Machine Learning",
+    "Python",
+    "IBM Watsonx.ai AutoAI",
+    "Scikit-learn",
+    "Pandas"
+  ],
+  "dataset": "Crop Recommendation Dataset (CSV)",
+  "features": [
+    "Crop Prediction",
+    "Soil Analysis",
+    "Environmental Analysis",
+    "High Accuracy Recommendation"
+  ]
+}
